@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.clevercross.app",
+        "sha256_cert_fingerprints": ["9E:F7:21:9B:50:B8:0F:F2:60:50:93:B9:40:CB:2A:0A:FD:A1:E8:D6:04:B8:31:15:34:C8:6A:41:E4:73:29:18"]
+      }
+    }]
