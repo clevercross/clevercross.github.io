@@ -4,14 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clever Cross – A fun & strategic X-O game for everyone</title>
-<meta name="description" content="Clever Cross is a fun and strategic tic-tac-toe (X-O) game for everyone – kids, parents and grandparents. Play against the computer or with family. Coming soon.">
+<meta name="description" content="Clever Cross is a fun and strategic tic-tac-toe (X-O) game for everyone – kids, parents and grandparents. Pick a friendly companion and play anytime.">
 <meta property="og:title" content="Clever Cross – Say hello to our new game!">
-<meta property="og:description" content="A fun & strategic X-O challenge for everyone. Coming soon.">
+<meta property="og:description" content="A fun & strategic X-O challenge for everyone. Play now!">
 <meta property="og:image" content="https://clevercross.com/poster-landscape.jpg">
 <meta property="og:url" content="https://clevercross.com/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#6a1fb0">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/png" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
@@ -56,7 +59,11 @@
     border-radius: 999px;
     font-size: 1.15rem;
     box-shadow: 0 4px 0 #c79f00;
+    text-decoration: none;
+    font-size: 1.4rem;
+    padding: 14px 40px;
   }
+  .badge:active { transform: translateY(3px); box-shadow: 0 1px 0 #c79f00; }
   footer {
     padding: 20px;
     font-size: .9rem;
@@ -72,9 +79,9 @@
     <img src="poster-portrait.jpg" width="1024" height="1536" alt="Clever Cross – a fun and strategic X-O challenge for everyone">
   </picture>
   <h1>Clever Cross</h1>
-  <p class="lead">The classic X-O game, made simple and friendly for every age. Play against the computer or with your family on one phone.</p>
-  <span class="badge">Coming soon</span>
+  <p class="lead">The classic X-O game with friendly companions who are always ready to play with you. Simple, bright and fun for every age.</p>
+  <a class="badge" href="/play">PLAY NOW</a>
 </main>
-<footer>&copy; 2026 Clever Cross</footer>
+<footer>&copy; 2026 Clever Cross · <a href="/privacy.html" style="color:#fff">Privacy Policy</a></footer>
 </body>
 </html>
