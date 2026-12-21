@@ -1,8 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.clevercross.app",
-        "sha256_cert_fingerprints": ["9E:F7:21:9B:50:B8:0F:F2:60:50:93:B9:40:CB:2A:0A:FD:A1:E8:D6:04:B8:31:15:34:C8:6A:41:E4:73:29:18"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.clevercross.app",
+    "sha256_cert_fingerprints": [
+      "5C:B2:FE:83:F0:81:0A:7D:18:5A:18:EB:54:C6:4C:4F:DD:BC:90:A2:07:79:12:A9:30:ED:5A:C5:93:A4:4E:F7",
+      "9E:F7:21:9B:50:B8:0F:F2:60:50:93:B9:40:CB:2A:0A:FD:A1:E8:D6:04:B8:31:15:34:C8:6A:41:E4:73:29:18"
+    ]
+  }
+}]
